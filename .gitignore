@@ -1,0 +1,31 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PyTorch Lightning logs (bisa di-generate ulang)
+lightning_logs/
+
+# Model weights (besar, bisa di-generate ulang dari training)
+models/*.ckpt
+models/*.pt
+
+# Jupyter
+.ipynb_checkpoints/
