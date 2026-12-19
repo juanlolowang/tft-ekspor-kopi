@@ -1,0 +1,9 @@
+Cluster,n,Model,MAE,RMSE,R2
+Cluster 1 (Primary Markets),444,TFT + Cluster,72280.32,153294.96,0.9926
+Cluster 1 (Primary Markets),444,TFT w/o Cluster,110118.89,275071.51,0.976
+Cluster 1 (Primary Markets),444,SARIMA,84898.0,267857.72,0.9773
+Cluster 1 (Primary Markets),444,LSTM,210042.56,455174.16,0.9344
+Cluster 2 (Emerging Markets),240,TFT + Cluster,140057.38,267162.32,0.9698
+Cluster 2 (Emerging Markets),240,TFT w/o Cluster,168751.41,282295.91,0.9663
+Cluster 2 (Emerging Markets),240,SARIMA,118546.53,229919.51,0.9777
+Cluster 2 (Emerging Markets),240,LSTM,462406.87,880012.35,0.6728

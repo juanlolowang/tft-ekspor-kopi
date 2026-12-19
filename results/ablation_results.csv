@@ -1,0 +1,7 @@
+Scope,Model,MAE,RMSE,R2,Params
+Overall (n=684),TFT + Cluster,96061.75,200743.78,0.986,123634
+Overall (n=684),TFT w/o Cluster,130691.7,277627.8,0.9732,123424
+Cluster 1 — Primary Markets (n=444),TFT + Cluster,72280.32,153294.96,0.9926,123634
+Cluster 1 — Primary Markets (n=444),TFT w/o Cluster,110118.89,275071.51,0.976,123424
+Cluster 2 — Emerging Markets (n=240),TFT + Cluster,140057.38,267162.32,0.9698,123634
+Cluster 2 — Emerging Markets (n=240),TFT w/o Cluster,168751.41,282295.91,0.9663,123424

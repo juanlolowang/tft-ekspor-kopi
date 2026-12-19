@@ -21,8 +21,8 @@ import config
 # Konfigurasi Disagregasi
 # ─────────────────────────────────────────────
 
-# Minimum tahun dengan ekspor > 0 agar negara dipertahankan
-MIN_ACTIVE_YEARS = 8
+# Minimum tahun dengan ekspor > 0 agar negara dipertahankan (dari config.py)
+MIN_ACTIVE_YEARS = config.MIN_ACTIVE_YEARS
 
 # Bobot musiman ekspor kopi Indonesia (puncak Mei–Agustus)
 SEASONAL_WEIGHTS = {
@@ -136,11 +136,11 @@ def disaggregate_to_monthly(df: pd.DataFrame, rng: np.random.Generator) -> pd.Da
         yearly_volume = row["export_volume"]
         yearly_fob = row["fob_usd"]
 
-        # Hitung price per kg dari data tahunan
+        # Hitung price per kg dari data tahunan (export_volume dalam satuan ton → × 1000 kg)
         if yearly_volume > 0:
-            yearly_price_per_kg = yearly_fob / yearly_volume
+            yearly_price_per_kg = yearly_fob / (yearly_volume * 1000.0)
         else:
-            yearly_price_per_kg = 0
+            yearly_price_per_kg = 0.0
 
         for month in range(1, 13):
             date = pd.Timestamp(f"{year}-{month:02d}-01")
@@ -168,7 +168,7 @@ def disaggregate_to_monthly(df: pd.DataFrame, rng: np.random.Generator) -> pd.Da
 
     # ── Normalisasi: pastikan sum bulanan = total tahunan ──
     group_sums = df_monthly.groupby(["country", "year"])["raw_weight"].transform("sum")
-    df_monthly["volume_kg"] = np.where(
+    df_monthly["volume_ton"] = np.where(
         group_sums > 0,
         df_monthly["raw_weight"] / group_sums * df_monthly["yearly_volume"],
         0
@@ -179,7 +179,7 @@ def disaggregate_to_monthly(df: pd.DataFrame, rng: np.random.Generator) -> pd.Da
         0
     )
 
-    # Price per kg: sedikit variasi bulanan (±3%) dari rata-rata tahunan
+    # Price per kg (USD/kg): sedikit variasi bulanan (±3%) dari rata-rata tahunan
     price_noise = rng.normal(1.0, 0.03, len(df_monthly))
     df_monthly["price_per_kg"] = df_monthly["yearly_price_per_kg"] * price_noise
     df_monthly["price_per_kg"] = df_monthly["price_per_kg"].clip(lower=0)
@@ -191,7 +191,7 @@ def disaggregate_to_monthly(df: pd.DataFrame, rng: np.random.Generator) -> pd.Da
     df_monthly["quarter"] = (df_monthly["month"] - 1) // 3 + 1
 
     # Round
-    df_monthly["volume_kg"] = df_monthly["volume_kg"].round(2)
+    df_monthly["volume_ton"] = df_monthly["volume_ton"].round(2)
     df_monthly["value_usd"] = df_monthly["value_usd"].round(2)
     df_monthly["price_per_kg"] = df_monthly["price_per_kg"].round(4)
 
@@ -221,7 +221,7 @@ def split_coffee_types(df: pd.DataFrame, rng: np.random.Generator) -> pd.DataFra
         for coffee_type, ratio in [("Robusta", robusta_ratio), ("Arabica", arabica_ratio)]:
             new_row = row.copy()
             new_row["coffee_type"] = coffee_type
-            new_row["volume_kg"] = round(row["volume_kg"] * ratio, 2)
+            new_row["volume_ton"] = round(row["volume_ton"] * ratio, 2)
             new_row["value_usd"] = round(row["value_usd"] * ratio, 2)
 
             # Arabica sedikit lebih mahal
@@ -245,7 +245,7 @@ def validate_disaggregation(df_monthly: pd.DataFrame, df_yearly: pd.DataFrame):
     print("\n🔍 Validasi disagregasi...")
 
     # Sum bulanan per negara per tahun
-    monthly_sums = df_monthly.groupby(["country", "year"])["volume_kg"].sum()
+    monthly_sums = df_monthly.groupby(["country", "year"])["volume_ton"].sum()
 
     # Sum dari data tahunan
     yearly_sums = df_yearly.set_index(["country", "year"])["export_volume"]
@@ -256,8 +256,8 @@ def validate_disaggregation(df_monthly: pd.DataFrame, df_yearly: pd.DataFrame):
     max_diff = diff.max()
     mean_diff = diff.mean()
 
-    print(f"   Max perbedaan volume: {max_diff:.4f} kg")
-    print(f"   Mean perbedaan volume: {mean_diff:.4f} kg")
+    print(f"   Max perbedaan volume: {max_diff:.4f} ton")
+    print(f"   Mean perbedaan volume: {mean_diff:.4f} ton")
 
     if max_diff < 1.0:
         print("   ✅ Validasi PASSED — disagregasi konsisten!")
@@ -318,11 +318,11 @@ if __name__ == "__main__":
 
     # Quick stats
     print("\n📊 Statistik Ringkas:")
-    print(f"   Volume total: {df['volume_kg'].sum():,.0f} kg")
+    print(f"   Volume total: {df['volume_ton'].sum():,.2f} ton")
     print(f"   Nilai total: ${df['value_usd'].sum():,.0f}")
-    print(f"   Rata-rata harga/kg: ${df['price_per_kg'].mean():.2f}")
+    print(f"   Rata-rata harga/kg: ${df[df['price_per_kg'] > 0]['price_per_kg'].mean():.2f}")
     print(f"\n   Top 5 negara (volume):")
-    top = df.groupby("country")["volume_kg"].sum().sort_values(ascending=False).head()
+    top = df.groupby("country")["volume_ton"].sum().sort_values(ascending=False).head()
     for country, vol in top.items():
-        print(f"   - {country}: {vol:,.0f} kg")
+        print(f"   - {country}: {vol:,.2f} ton")
     print(f"\n   Timesteps per group: {df.groupby(['country', 'coffee_type'])['date'].nunique().iloc[0]}")

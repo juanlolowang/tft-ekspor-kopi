@@ -97,9 +97,9 @@ def run_pipeline(skip_tft=False, skip_baselines=False):
     # ─── Step 7: Evaluation ──────────────────────────────────
     if tft_results and baseline_results is not None:
         print("\n" + "─" * 60)
-        print("🏆 STEP 7: Evaluation & Comparison")
+        print("🏆 STEP 7: Evaluation & Comparison (MAE, RMSE, R²)")
         print("─" * 60)
-        comparison = compare_models(tft_results["predictions"], baseline_results)
+        comparison = compare_models(tft_results["predictions_df"], baseline_results)
         plot_dir = config.RESULTS_DIR / "plots"
         plot_comparison(comparison, save_path=plot_dir / "model_comparison.png")
     

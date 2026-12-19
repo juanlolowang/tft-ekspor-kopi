@@ -1,0 +1,685 @@
+group_id,country,coffee_type,date,horizon,actual,predicted,p10,p90
+Algeria__Arabica,Algeria,Arabica,2023-05-01,1,25312.14,36596.77,30067.67,55377.33
+Algeria__Arabica,Algeria,Arabica,2023-06-01,2,26054.88,49146.3,41772.03,72332.63
+Algeria__Arabica,Algeria,Arabica,2023-07-01,3,32953.58,63987.04,57027.24,97060.38
+Algeria__Arabica,Algeria,Arabica,2023-08-01,4,26518.92,54747.3,49524.4,80787.13
+Algeria__Arabica,Algeria,Arabica,2023-09-01,5,40538.69,48652.78,44133.14,71343.43
+Algeria__Arabica,Algeria,Arabica,2023-10-01,6,34826.63,53741.62,49008.89,79443.22
+Algeria__Robusta,Algeria,Robusta,2023-05-01,1,1240294.65,1295637.5,1160306.0,1794849.38
+Algeria__Robusta,Algeria,Robusta,2023-06-01,2,1276689.2,1409981.5,1276689.62,1973959.62
+Algeria__Robusta,Algeria,Robusta,2023-07-01,3,1457040.85,1463293.62,1368670.88,2088512.88
+Algeria__Robusta,Algeria,Robusta,2023-08-01,4,1299426.96,1310886.38,1224760.88,1834196.75
+Algeria__Robusta,Algeria,Robusta,2023-09-01,5,1174461.06,1242323.0,1160038.25,1731337.25
+Algeria__Robusta,Algeria,Robusta,2023-10-01,6,1050744.96,1029854.19,965155.56,1413318.88
+Armenia__Arabica,Armenia,Arabica,2023-05-01,1,167198.55,163840.88,148635.77,263882.5
+Armenia__Arabica,Armenia,Arabica,2023-06-01,2,176357.52,169223.03,161270.3,266894.53
+Armenia__Arabica,Armenia,Arabica,2023-07-01,3,127969.28,161535.2,166856.75,250772.28
+Armenia__Arabica,Armenia,Arabica,2023-08-01,4,160074.11,151354.72,158315.38,229758.22
+Armenia__Arabica,Armenia,Arabica,2023-09-01,5,142375.74,130987.97,138449.59,193041.78
+Armenia__Arabica,Armenia,Arabica,2023-10-01,6,84073.46,125322.6,135167.38,181550.69
+Armenia__Robusta,Armenia,Robusta,2023-05-01,1,503204.74,405092.59,358938.69,652456.81
+Armenia__Robusta,Armenia,Robusta,2023-06-01,2,419880.76,430459.5,400359.38,684472.81
+Armenia__Robusta,Armenia,Robusta,2023-07-01,3,499804.98,430503.03,435438.53,680923.88
+Armenia__Robusta,Armenia,Robusta,2023-08-01,4,528597.0,406075.44,416132.44,629102.12
+Armenia__Robusta,Armenia,Robusta,2023-09-01,5,494996.95,408339.09,421228.84,631746.25
+Armenia__Robusta,Armenia,Robusta,2023-10-01,6,372481.27,352403.62,374219.47,523442.94
+Australia__Arabica,Australia,Arabica,2023-05-01,1,377078.54,496398.47,436743.19,648898.69
+Australia__Arabica,Australia,Arabica,2023-06-01,2,402484.85,531505.5,468097.0,694689.0
+Australia__Arabica,Australia,Arabica,2023-07-01,3,511581.34,602181.56,542936.25,800207.69
+Australia__Arabica,Australia,Arabica,2023-08-01,4,412491.32,599277.56,542969.94,777959.12
+Australia__Arabica,Australia,Arabica,2023-09-01,5,365114.71,522133.72,475016.12,657117.69
+Australia__Arabica,Australia,Arabica,2023-10-01,6,365786.7,479094.78,431313.0,605257.81
+Australia__Robusta,Australia,Robusta,2023-05-01,1,361558.75,399207.56,351724.06,517538.09
+Australia__Robusta,Australia,Robusta,2023-06-01,2,312671.46,447295.56,393424.56,585172.06
+Australia__Robusta,Australia,Robusta,2023-07-01,3,415179.44,479517.59,431822.53,629098.5
+Australia__Robusta,Australia,Robusta,2023-08-01,4,346436.45,478539.97,433350.19,615496.12
+Australia__Robusta,Australia,Robusta,2023-09-01,5,322118.21,447110.47,406450.5,562406.25
+Australia__Robusta,Australia,Robusta,2023-10-01,6,300537.78,404980.19,366500.84,506776.41
+Belgium__Arabica,Belgium,Arabica,2023-05-01,1,787048.7,644504.38,564052.56,862887.25
+Belgium__Arabica,Belgium,Arabica,2023-06-01,2,721945.86,704708.75,618490.0,946200.75
+Belgium__Arabica,Belgium,Arabica,2023-07-01,3,600572.88,713079.62,640567.94,944607.62
+Belgium__Arabica,Belgium,Arabica,2023-08-01,4,686007.45,709763.94,640693.81,922768.06
+Belgium__Arabica,Belgium,Arabica,2023-09-01,5,566266.91,669078.19,606519.19,853683.88
+Belgium__Arabica,Belgium,Arabica,2023-10-01,6,589581.66,563219.94,505059.25,721318.62
+Belgium__Robusta,Belgium,Robusta,2023-05-01,1,1057213.34,1328741.62,1173537.75,1725943.25
+Belgium__Robusta,Belgium,Robusta,2023-06-01,2,1410211.45,1488467.75,1322351.38,1961877.12
+Belgium__Robusta,Belgium,Robusta,2023-07-01,3,1354630.9,1563463.25,1426483.62,2077067.88
+Belgium__Robusta,Belgium,Robusta,2023-08-01,4,1269772.93,1510165.5,1378575.62,1965992.0
+Belgium__Robusta,Belgium,Robusta,2023-09-01,5,1186523.86,1251591.5,1146240.25,1582179.5
+Belgium__Robusta,Belgium,Robusta,2023-10-01,6,978723.39,1173665.38,1067381.62,1491511.5
+Brunei__Arabica,Brunei,Arabica,2023-05-01,1,3581.55,3944.95,3493.4,4843.33
+Brunei__Arabica,Brunei,Arabica,2023-06-01,2,3655.73,4302.54,3826.01,5341.68
+Brunei__Arabica,Brunei,Arabica,2023-07-01,3,3647.46,4694.48,4292.74,5949.2
+Brunei__Arabica,Brunei,Arabica,2023-08-01,4,3276.07,4750.69,4349.03,6022.9
+Brunei__Arabica,Brunei,Arabica,2023-09-01,5,2549.23,4117.52,3740.16,5076.29
+Brunei__Arabica,Brunei,Arabica,2023-10-01,6,3155.1,3904.66,3532.3,4780.98
+Brunei__Robusta,Brunei,Robusta,2023-05-01,1,13757.09,14084.52,12838.97,17278.12
+Brunei__Robusta,Brunei,Robusta,2023-06-01,2,17915.42,15289.43,14000.77,19088.33
+Brunei__Robusta,Brunei,Robusta,2023-07-01,3,20535.03,15028.04,14018.86,18828.47
+Brunei__Robusta,Brunei,Robusta,2023-08-01,4,16803.52,14537.68,13564.85,18157.33
+Brunei__Robusta,Brunei,Robusta,2023-09-01,5,14489.01,13515.03,12607.92,16748.99
+Brunei__Robusta,Brunei,Robusta,2023-10-01,6,12444.84,12688.18,11820.98,15675.93
+Bulgaria__Arabica,Bulgaria,Arabica,2023-05-01,1,26275.84,40242.13,34171.49,60931.04
+Bulgaria__Arabica,Bulgaria,Arabica,2023-06-01,2,31005.96,39511.38,34274.95,58123.23
+Bulgaria__Arabica,Bulgaria,Arabica,2023-07-01,3,30431.78,43586.58,39014.16,63926.41
+Bulgaria__Arabica,Bulgaria,Arabica,2023-08-01,4,25051.01,45424.65,40859.48,65837.06
+Bulgaria__Arabica,Bulgaria,Arabica,2023-09-01,5,23175.13,44727.83,40382.88,63704.52
+Bulgaria__Arabica,Bulgaria,Arabica,2023-10-01,6,28148.37,35579.29,32371.1,49524.73
+Bulgaria__Robusta,Bulgaria,Robusta,2023-05-01,1,90631.22,103703.55,87081.06,159948.61
+Bulgaria__Robusta,Bulgaria,Robusta,2023-06-01,2,104292.8,118659.73,100920.76,182783.09
+Bulgaria__Robusta,Bulgaria,Robusta,2023-07-01,3,99825.01,122898.76,108800.68,185662.41
+Bulgaria__Robusta,Bulgaria,Robusta,2023-08-01,4,96561.1,119266.81,106587.27,174497.53
+Bulgaria__Robusta,Bulgaria,Robusta,2023-09-01,5,75058.76,126170.56,113039.8,182773.34
+Bulgaria__Robusta,Bulgaria,Robusta,2023-10-01,6,69236.18,101240.31,91400.75,143020.98
+Cambodia__Arabica,Cambodia,Arabica,2023-05-01,1,3047.88,2368.66,1781.13,4550.97
+Cambodia__Arabica,Cambodia,Arabica,2023-06-01,2,3510.57,2534.02,2053.21,4674.55
+Cambodia__Arabica,Cambodia,Arabica,2023-07-01,3,3334.74,2364.9,2109.95,4208.31
+Cambodia__Arabica,Cambodia,Arabica,2023-08-01,4,3423.04,2378.68,2153.92,4153.48
+Cambodia__Arabica,Cambodia,Arabica,2023-09-01,5,2692.45,1885.3,1718.24,3157.71
+Cambodia__Arabica,Cambodia,Arabica,2023-10-01,6,2492.89,1984.3,1871.62,3247.55
+Cambodia__Robusta,Cambodia,Robusta,2023-05-01,1,9813.1,6337.45,4365.79,13046.57
+Cambodia__Robusta,Cambodia,Robusta,2023-06-01,2,10853.07,6986.11,5181.69,13819.66
+Cambodia__Robusta,Cambodia,Robusta,2023-07-01,3,11290.17,6808.84,5627.67,13085.56
+Cambodia__Robusta,Cambodia,Robusta,2023-08-01,4,11200.37,6706.45,5615.59,12557.68
+Cambodia__Robusta,Cambodia,Robusta,2023-09-01,5,8856.88,5565.84,4690.47,9990.26
+Cambodia__Robusta,Cambodia,Robusta,2023-10-01,6,7834.77,5484.98,4735.24,9609.92
+Canada__Arabica,Canada,Arabica,2023-05-01,1,723189.82,816359.31,748754.88,928193.44
+Canada__Arabica,Canada,Arabica,2023-06-01,2,975448.1,830541.56,762304.75,949334.44
+Canada__Arabica,Canada,Arabica,2023-07-01,3,846875.4,894011.62,837114.62,1042864.62
+Canada__Arabica,Canada,Arabica,2023-08-01,4,820060.89,839795.75,784510.25,966082.88
+Canada__Arabica,Canada,Arabica,2023-09-01,5,754641.95,767044.12,716860.44,872165.75
+Canada__Arabica,Canada,Arabica,2023-10-01,6,801783.06,678730.5,630953.88,770083.0
+Canada__Robusta,Canada,Robusta,2023-05-01,1,936591.94,965672.06,885184.25,1109594.38
+Canada__Robusta,Canada,Robusta,2023-06-01,2,1044718.29,1025027.5,941829.88,1196184.0
+Canada__Robusta,Canada,Robusta,2023-07-01,3,1020087.45,1020189.38,950655.38,1196267.25
+Canada__Robusta,Canada,Robusta,2023-08-01,4,1166943.25,1022884.0,953208.19,1199909.88
+Canada__Robusta,Canada,Robusta,2023-09-01,5,979750.85,893345.12,830806.94,1026258.94
+Canada__Robusta,Canada,Robusta,2023-10-01,6,866332.91,792664.75,731977.25,910191.94
+China__Arabica,China,Arabica,2023-05-01,1,854729.76,936950.06,850665.5,1199445.25
+China__Arabica,China,Arabica,2023-06-01,2,1327032.43,1018307.5,940427.06,1325026.38
+China__Arabica,China,Arabica,2023-07-01,3,916585.71,1066109.0,1026601.56,1408790.75
+China__Arabica,China,Arabica,2023-08-01,4,933563.16,980684.62,936649.88,1264655.25
+China__Arabica,China,Arabica,2023-09-01,5,858901.76,926686.25,884025.12,1182012.38
+China__Arabica,China,Arabica,2023-10-01,6,692200.0,844798.5,803730.44,1060673.25
+China__Robusta,China,Robusta,2023-05-01,1,2428583.92,2503721.5,2288567.0,3166247.25
+China__Robusta,China,Robusta,2023-06-01,2,2556876.86,2665533.25,2472485.75,3402516.0
+China__Robusta,China,Robusta,2023-07-01,3,2248936.5,2533831.25,2393681.25,3174353.0
+China__Robusta,China,Robusta,2023-08-01,4,2200826.5,2559307.0,2423510.0,3209594.25
+China__Robusta,China,Robusta,2023-09-01,5,1925166.0,2475881.25,2340395.75,3074005.0
+China__Robusta,China,Robusta,2023-10-01,6,1960772.96,2310281.0,2181278.75,2823500.5
+Czechia__Arabica,Czechia,Arabica,2023-05-01,1,3062.6,3280.7,1992.64,7859.32
+Czechia__Arabica,Czechia,Arabica,2023-06-01,2,3768.21,4027.41,2663.73,9335.53
+Czechia__Arabica,Czechia,Arabica,2023-07-01,3,3848.86,3673.37,2832.04,8463.94
+Czechia__Arabica,Czechia,Arabica,2023-08-01,4,3476.66,3691.64,2942.62,8603.61
+Czechia__Arabica,Czechia,Arabica,2023-09-01,5,3543.66,2997.87,2458.32,6788.11
+Czechia__Arabica,Czechia,Arabica,2023-10-01,6,2747.67,2472.96,2150.58,5339.62
+Czechia__Robusta,Czechia,Robusta,2023-05-01,1,5484.44,5549.54,3321.84,13848.74
+Czechia__Robusta,Czechia,Robusta,2023-06-01,2,6805.6,5544.25,3637.89,12947.84
+Czechia__Robusta,Czechia,Robusta,2023-07-01,3,6392.38,5497.14,4197.26,12970.18
+Czechia__Robusta,Czechia,Robusta,2023-08-01,4,5653.88,4938.59,3917.2,11529.33
+Czechia__Robusta,Czechia,Robusta,2023-09-01,5,5131.21,4779.19,3862.16,11227.9
+Czechia__Robusta,Czechia,Robusta,2023-10-01,6,3622.61,3534.57,3047.83,7782.86
+Denmark__Arabica,Denmark,Arabica,2023-05-01,1,25670.33,20944.29,18348.39,28797.0
+Denmark__Arabica,Denmark,Arabica,2023-06-01,2,26193.6,24778.68,22041.34,34729.08
+Denmark__Arabica,Denmark,Arabica,2023-07-01,3,26579.62,27851.84,26123.6,39979.95
+Denmark__Arabica,Denmark,Arabica,2023-08-01,4,30285.01,26546.14,24837.11,37733.1
+Denmark__Arabica,Denmark,Arabica,2023-09-01,5,17380.72,23853.77,22289.74,33320.15
+Denmark__Arabica,Denmark,Arabica,2023-10-01,6,20438.24,20603.83,19362.95,28166.13
+Denmark__Robusta,Denmark,Robusta,2023-05-01,1,26982.52,28259.97,24957.02,39912.52
+Denmark__Robusta,Denmark,Robusta,2023-06-01,2,32831.17,29638.61,26664.99,41949.76
+Denmark__Robusta,Denmark,Robusta,2023-07-01,3,31475.82,30136.6,28443.1,42989.81
+Denmark__Robusta,Denmark,Robusta,2023-08-01,4,32040.35,27718.61,26248.98,39083.77
+Denmark__Robusta,Denmark,Robusta,2023-09-01,5,26193.98,26373.72,25005.0,37015.24
+Denmark__Robusta,Denmark,Robusta,2023-10-01,6,26373.02,23253.43,22249.64,32057.67
+Egypt__Arabica,Egypt,Arabica,2023-05-01,1,1069473.76,462370.47,415202.84,610368.06
+Egypt__Arabica,Egypt,Arabica,2023-06-01,2,1131393.01,528301.06,485592.16,714341.5
+Egypt__Arabica,Egypt,Arabica,2023-07-01,3,1267124.63,453487.53,424263.44,595867.38
+Egypt__Arabica,Egypt,Arabica,2023-08-01,4,663947.59,453718.53,424733.03,598595.0
+Egypt__Arabica,Egypt,Arabica,2023-09-01,5,1003248.88,463019.12,432544.66,615058.44
+Egypt__Arabica,Egypt,Arabica,2023-10-01,6,365994.98,291116.31,265139.0,389117.41
+Egypt__Robusta,Egypt,Robusta,2023-05-01,1,6985812.59,7275590.0,6814016.5,8317856.5
+Egypt__Robusta,Egypt,Robusta,2023-06-01,2,8211861.16,7482584.0,7069426.0,8600943.0
+Egypt__Robusta,Egypt,Robusta,2023-07-01,3,8115184.41,7512443.0,7228464.0,8664880.0
+Egypt__Robusta,Egypt,Robusta,2023-08-01,4,7821465.52,7407416.0,7073249.5,8453567.0
+Egypt__Robusta,Egypt,Robusta,2023-09-01,5,7079965.3,6612053.5,6237634.0,7352449.0
+Egypt__Robusta,Egypt,Robusta,2023-10-01,6,6298204.43,5947174.5,5486972.0,6659884.5
+Finland__Arabica,Finland,Arabica,2023-05-01,1,0.0,110.03,31.96,559.72
+Finland__Arabica,Finland,Arabica,2023-06-01,2,0.0,137.03,42.17,658.67
+Finland__Arabica,Finland,Arabica,2023-07-01,3,0.0,114.62,43.14,487.25
+Finland__Arabica,Finland,Arabica,2023-08-01,4,0.0,150.53,60.22,619.43
+Finland__Arabica,Finland,Arabica,2023-09-01,5,0.0,162.8,69.0,621.06
+Finland__Arabica,Finland,Arabica,2023-10-01,6,0.0,122.55,56.2,416.11
+Finland__Robusta,Finland,Robusta,2023-05-01,1,0.0,228.36,58.79,1347.49
+Finland__Robusta,Finland,Robusta,2023-06-01,2,0.0,283.1,77.22,1584.57
+Finland__Robusta,Finland,Robusta,2023-07-01,3,0.0,235.19,79.82,1155.6
+Finland__Robusta,Finland,Robusta,2023-08-01,4,0.0,243.59,88.61,1107.4
+Finland__Robusta,Finland,Robusta,2023-09-01,5,0.0,320.77,122.78,1401.29
+Finland__Robusta,Finland,Robusta,2023-10-01,6,0.0,249.6,104.91,957.68
+France__Arabica,France,Arabica,2023-05-01,1,91620.63,126311.3,105319.97,220872.69
+France__Arabica,France,Arabica,2023-06-01,2,112389.6,138689.58,118722.89,233294.72
+France__Arabica,France,Arabica,2023-07-01,3,94757.46,140964.34,127061.09,227336.5
+France__Arabica,France,Arabica,2023-08-01,4,112054.87,152873.86,138479.97,242439.64
+France__Arabica,France,Arabica,2023-09-01,5,83234.3,123696.58,113388.86,188262.16
+France__Arabica,France,Arabica,2023-10-01,6,89584.7,110286.84,101519.25,167248.66
+France__Robusta,France,Robusta,2023-05-01,1,133217.11,167314.38,138027.33,304561.97
+France__Robusta,France,Robusta,2023-06-01,2,189839.18,192398.33,162178.41,340263.09
+France__Robusta,France,Robusta,2023-07-01,3,166933.46,202659.42,180491.56,343534.44
+France__Robusta,France,Robusta,2023-08-01,4,137303.16,200134.55,179983.3,324723.44
+France__Robusta,France,Robusta,2023-09-01,5,117130.49,180882.38,164021.12,283434.72
+France__Robusta,France,Robusta,2023-10-01,6,127095.27,152042.62,138960.86,236547.03
+Georgia__Arabica,Georgia,Arabica,2023-05-01,1,571276.56,473674.41,427115.75,533423.94
+Georgia__Arabica,Georgia,Arabica,2023-06-01,2,569717.46,566788.62,519797.59,660700.12
+Georgia__Arabica,Georgia,Arabica,2023-07-01,3,530464.65,552440.06,511703.28,640818.5
+Georgia__Arabica,Georgia,Arabica,2023-08-01,4,566047.61,547035.94,506354.66,631843.25
+Georgia__Arabica,Georgia,Arabica,2023-09-01,5,590801.76,443696.19,405440.81,498320.88
+Georgia__Arabica,Georgia,Arabica,2023-10-01,6,464012.91,473049.62,433144.84,533421.44
+Georgia__Robusta,Georgia,Robusta,2023-05-01,1,2175385.2,2167422.75,2030454.75,2398489.25
+Georgia__Robusta,Georgia,Robusta,2023-06-01,2,2717052.47,2218140.5,2089726.25,2467381.5
+Georgia__Robusta,Georgia,Robusta,2023-07-01,3,2797518.11,2241010.5,2148214.75,2507076.0
+Georgia__Robusta,Georgia,Robusta,2023-08-01,4,2375554.17,2157182.25,2046264.62,2378440.0
+Georgia__Robusta,Georgia,Robusta,2023-09-01,5,2099700.85,1970374.88,1849467.75,2139364.25
+Georgia__Robusta,Georgia,Robusta,2023-10-01,6,1719580.93,1859649.88,1728077.75,2019726.5
+Germany__Arabica,Germany,Arabica,2023-05-01,1,1314293.62,1322753.75,1158393.25,1791483.88
+Germany__Arabica,Germany,Arabica,2023-06-01,2,1539368.09,1649545.75,1443602.75,2279438.25
+Germany__Arabica,Germany,Arabica,2023-07-01,3,1468042.03,1704976.62,1535532.25,2329864.5
+Germany__Arabica,Germany,Arabica,2023-08-01,4,1379558.81,1711827.62,1549724.5,2294283.75
+Germany__Arabica,Germany,Arabica,2023-09-01,5,1109862.12,1588313.0,1444193.5,2078706.62
+Germany__Arabica,Germany,Arabica,2023-10-01,6,1153474.73,1561034.75,1420677.0,2032124.62
+Germany__Robusta,Germany,Robusta,2023-05-01,1,1970847.65,2001793.12,1722437.5,2762066.0
+Germany__Robusta,Germany,Robusta,2023-06-01,2,1813720.95,2163319.5,1871159.88,2990786.5
+Germany__Robusta,Germany,Robusta,2023-07-01,3,2128624.41,2275728.25,2023696.38,3129855.0
+Germany__Robusta,Germany,Robusta,2023-08-01,4,2063718.82,2256333.0,2020603.12,3035770.5
+Germany__Robusta,Germany,Robusta,2023-09-01,5,1695368.85,2070150.38,1863143.38,2725433.5
+Germany__Robusta,Germany,Robusta,2023-10-01,6,1613133.34,1947415.5,1746234.75,2560569.25
+Greece__Arabica,Greece,Arabica,2023-05-01,1,94514.77,109267.88,98727.63,139946.2
+Greece__Arabica,Greece,Arabica,2023-06-01,2,84167.47,120013.92,109080.78,156372.34
+Greece__Arabica,Greece,Arabica,2023-07-01,3,121006.09,119676.07,111077.23,156619.05
+Greece__Arabica,Greece,Arabica,2023-08-01,4,115293.99,114194.62,105868.19,147691.61
+Greece__Arabica,Greece,Arabica,2023-09-01,5,91938.63,94490.98,87701.71,119342.93
+Greece__Arabica,Greece,Arabica,2023-10-01,6,92092.02,85818.52,78783.27,109395.19
+Greece__Robusta,Greece,Robusta,2023-05-01,1,248990.38,239600.28,214755.62,304749.66
+Greece__Robusta,Greece,Robusta,2023-06-01,2,303091.03,258857.05,232999.44,333627.41
+Greece__Robusta,Greece,Robusta,2023-07-01,3,316937.72,269739.72,248392.81,353171.72
+Greece__Robusta,Greece,Robusta,2023-08-01,4,195118.99,253042.27,232636.42,325547.31
+Greece__Robusta,Greece,Robusta,2023-09-01,5,197302.33,223879.64,205994.41,283064.62
+Greece__Robusta,Greece,Robusta,2023-10-01,6,171609.89,209707.8,192302.94,265253.31
+Guam__Arabica,Guam,Arabica,2023-05-01,1,0.0,42.76,22.67,144.21
+Guam__Arabica,Guam,Arabica,2023-06-01,2,0.0,46.56,25.03,143.48
+Guam__Arabica,Guam,Arabica,2023-07-01,3,0.0,42.82,25.92,120.62
+Guam__Arabica,Guam,Arabica,2023-08-01,4,0.0,42.77,26.68,114.47
+Guam__Arabica,Guam,Arabica,2023-09-01,5,0.0,45.7,29.15,116.64
+Guam__Arabica,Guam,Arabica,2023-10-01,6,0.0,43.02,28.6,102.84
+Guam__Robusta,Guam,Robusta,2023-05-01,1,0.0,83.56,38.7,317.07
+Guam__Robusta,Guam,Robusta,2023-06-01,2,0.0,97.16,45.7,335.5
+Guam__Robusta,Guam,Robusta,2023-07-01,3,0.0,98.85,53.1,314.08
+Guam__Robusta,Guam,Robusta,2023-08-01,4,0.0,96.76,54.01,287.23
+Guam__Robusta,Guam,Robusta,2023-09-01,5,0.0,119.74,68.89,343.0
+Guam__Robusta,Guam,Robusta,2023-10-01,6,0.0,99.45,60.69,257.3
+Hong Kong__Arabica,Hong Kong,Arabica,2023-05-01,1,81029.09,95929.77,87415.63,114068.03
+Hong Kong__Arabica,Hong Kong,Arabica,2023-06-01,2,85095.1,96240.05,87710.08,114522.34
+Hong Kong__Arabica,Hong Kong,Arabica,2023-07-01,3,94018.48,99184.58,91966.98,119282.97
+Hong Kong__Arabica,Hong Kong,Arabica,2023-08-01,4,88940.38,93000.49,85989.66,110243.41
+Hong Kong__Arabica,Hong Kong,Arabica,2023-09-01,5,81297.89,84802.45,78287.38,99477.67
+Hong Kong__Arabica,Hong Kong,Arabica,2023-10-01,6,78023.77,74132.39,67783.95,87127.25
+Hong Kong__Robusta,Hong Kong,Robusta,2023-05-01,1,153477.0,154049.94,141403.41,179039.33
+Hong Kong__Robusta,Hong Kong,Robusta,2023-06-01,2,203242.0,166371.47,152741.69,196922.03
+Hong Kong__Robusta,Hong Kong,Robusta,2023-07-01,3,184720.19,169071.23,157605.7,201818.52
+Hong Kong__Robusta,Hong Kong,Robusta,2023-08-01,4,163915.47,164755.45,153304.69,195071.58
+Hong Kong__Robusta,Hong Kong,Robusta,2023-09-01,5,150194.28,150022.42,139468.69,174920.23
+Hong Kong__Robusta,Hong Kong,Robusta,2023-10-01,6,134759.95,127975.84,117700.73,149425.98
+India__Arabica,India,Arabica,2023-05-01,1,916092.07,1007103.5,922300.88,1283154.12
+India__Arabica,India,Arabica,2023-06-01,2,827618.14,1025050.94,951030.75,1293473.25
+India__Arabica,India,Arabica,2023-07-01,3,961035.07,1051668.62,1012540.81,1334250.0
+India__Arabica,India,Arabica,2023-08-01,4,1105607.81,977400.88,935227.12,1205068.0
+India__Arabica,India,Arabica,2023-09-01,5,868813.33,866892.62,826365.25,1045522.5
+India__Arabica,India,Arabica,2023-10-01,6,723099.56,803893.69,762349.88,967286.88
+India__Robusta,India,Robusta,2023-05-01,1,4397272.28,4058038.75,3738191.0,5102946.5
+India__Robusta,India,Robusta,2023-06-01,2,4571046.9,4284782.0,4032907.5,5419433.0
+India__Robusta,India,Robusta,2023-07-01,3,4410078.42,4266181.0,4132011.5,5368409.5
+India__Robusta,India,Robusta,2023-08-01,4,3762303.83,4192644.5,4038388.0,5202690.0
+India__Robusta,India,Robusta,2023-09-01,5,3770610.88,3581220.5,3426577.25,4269905.5
+India__Robusta,India,Robusta,2023-10-01,6,3090325.7,3263640.75,3095123.0,3883365.0
+Iran__Arabica,Iran,Arabica,2023-05-01,1,41967.41,42168.93,38189.97,53455.93
+Iran__Arabica,Iran,Arabica,2023-06-01,2,39786.73,52184.22,47758.91,68435.11
+Iran__Arabica,Iran,Arabica,2023-07-01,3,50521.66,53014.75,50026.14,70035.35
+Iran__Arabica,Iran,Arabica,2023-08-01,4,59483.41,51619.95,48560.44,67846.55
+Iran__Arabica,Iran,Arabica,2023-09-01,5,30086.19,38034.05,35710.4,48175.97
+Iran__Arabica,Iran,Arabica,2023-10-01,6,34004.43,35774.62,33111.11,45791.62
+Iran__Robusta,Iran,Robusta,2023-05-01,1,209168.8,207560.94,188812.0,268204.5
+Iran__Robusta,Iran,Robusta,2023-06-01,2,213543.08,214457.22,196290.17,278445.81
+Iran__Robusta,Iran,Robusta,2023-07-01,3,225859.51,219068.38,205283.11,288307.81
+Iran__Robusta,Iran,Robusta,2023-08-01,4,205382.71,219599.67,205568.75,289781.47
+Iran__Robusta,Iran,Robusta,2023-09-01,5,181928.61,177503.61,166564.84,226847.25
+Iran__Robusta,Iran,Robusta,2023-10-01,6,161594.39,160299.06,149714.27,205126.16
+Ireland__Arabica,Ireland,Arabica,2023-05-01,1,34150.38,37158.09,32952.66,48311.65
+Ireland__Arabica,Ireland,Arabica,2023-06-01,2,35270.77,41666.79,37089.73,55037.79
+Ireland__Arabica,Ireland,Arabica,2023-07-01,3,43271.73,43994.26,40134.51,58657.02
+Ireland__Arabica,Ireland,Arabica,2023-08-01,4,40628.49,42208.6,38492.77,55096.34
+Ireland__Arabica,Ireland,Arabica,2023-09-01,5,27854.55,38375.22,35045.79,49090.0
+Ireland__Arabica,Ireland,Arabica,2023-10-01,6,26245.4,32950.62,29883.94,42057.52
+Ireland__Robusta,Ireland,Robusta,2023-05-01,1,50028.94,52694.42,46432.51,69734.38
+Ireland__Robusta,Ireland,Robusta,2023-06-01,2,56951.92,58125.5,51453.98,77403.5
+Ireland__Robusta,Ireland,Robusta,2023-07-01,3,64048.79,61223.73,55553.58,81595.26
+Ireland__Robusta,Ireland,Robusta,2023-08-01,4,49766.61,54411.0,49524.63,69882.77
+Ireland__Robusta,Ireland,Robusta,2023-09-01,5,48006.0,55601.23,50479.41,71317.17
+Ireland__Robusta,Ireland,Robusta,2023-10-01,6,43555.08,50757.76,46014.75,64619.9
+Israel__Arabica,Israel,Arabica,2023-05-01,1,16834.02,20354.88,18843.31,27794.26
+Israel__Arabica,Israel,Arabica,2023-06-01,2,22015.01,22072.01,21121.18,30269.53
+Israel__Arabica,Israel,Arabica,2023-07-01,3,22384.97,21467.03,21404.23,29155.4
+Israel__Arabica,Israel,Arabica,2023-08-01,4,21062.53,21304.2,21171.92,28760.99
+Israel__Arabica,Israel,Arabica,2023-09-01,5,16564.14,16391.75,16274.68,21291.75
+Israel__Arabica,Israel,Arabica,2023-10-01,6,15317.39,15727.74,15670.68,20434.08
+Israel__Robusta,Israel,Robusta,2023-05-01,1,34979.86,38073.31,35115.24,51910.63
+Israel__Robusta,Israel,Robusta,2023-06-01,2,37646.87,40240.48,37933.41,54855.8
+Israel__Robusta,Israel,Robusta,2023-07-01,3,34163.32,41485.91,41161.53,56698.19
+Israel__Robusta,Israel,Robusta,2023-08-01,4,33267.06,41782.47,41353.42,56952.19
+Israel__Robusta,Israel,Robusta,2023-09-01,5,30879.92,29944.65,29391.16,39081.72
+Israel__Robusta,Israel,Robusta,2023-10-01,6,31835.68,30901.77,30577.63,40136.31
+Italy__Arabica,Italy,Arabica,2023-05-01,1,1871533.94,2120619.5,1925610.62,2546532.5
+Italy__Arabica,Italy,Arabica,2023-06-01,2,2117780.17,2418269.25,2199682.75,2964669.25
+Italy__Arabica,Italy,Arabica,2023-07-01,3,2292231.51,2433039.5,2250685.0,2977388.5
+Italy__Arabica,Italy,Arabica,2023-08-01,4,2267619.56,2348178.25,2170807.0,2830010.75
+Italy__Arabica,Italy,Arabica,2023-09-01,5,1939532.6,1999381.5,1844521.75,2366642.5
+Italy__Arabica,Italy,Arabica,2023-10-01,6,1648013.39,2023601.75,1855761.12,2410222.25
+Italy__Robusta,Italy,Robusta,2023-05-01,1,2202023.46,2018153.5,1813121.75,2498852.75
+Italy__Robusta,Italy,Robusta,2023-06-01,2,2542513.82,2208803.75,1991945.75,2762292.75
+Italy__Robusta,Italy,Robusta,2023-07-01,3,2444807.33,2245135.0,2064082.62,2798651.75
+Italy__Robusta,Italy,Robusta,2023-08-01,4,1919735.21,2230469.25,2054410.62,2748560.0
+Italy__Robusta,Italy,Robusta,2023-09-01,5,1888774.89,2006175.38,1851327.75,2421308.5
+Italy__Robusta,Italy,Robusta,2023-10-01,6,1808686.74,1873511.5,1718373.5,2262681.0
+Japan__Arabica,Japan,Arabica,2023-05-01,1,2350514.56,2224591.25,2009233.12,2680696.25
+Japan__Arabica,Japan,Arabica,2023-06-01,2,2367244.56,2370026.0,2151797.0,2901341.75
+Japan__Arabica,Japan,Arabica,2023-07-01,3,2203346.81,2413355.0,2234047.75,2984526.75
+Japan__Arabica,Japan,Arabica,2023-08-01,4,2249237.65,2278486.25,2099590.5,2765619.25
+Japan__Arabica,Japan,Arabica,2023-09-01,5,2360745.08,1918295.5,1766537.5,2278605.75
+Japan__Arabica,Japan,Arabica,2023-10-01,6,1620747.63,1869329.88,1710375.38,2233779.25
+Japan__Robusta,Japan,Robusta,2023-05-01,1,4291373.12,3811015.0,3455162.0,4556640.0
+Japan__Robusta,Japan,Robusta,2023-06-01,2,3996171.36,4116145.5,3734392.5,4968510.0
+Japan__Robusta,Japan,Robusta,2023-07-01,3,4581947.03,4218232.0,3889050.25,5120374.5
+Japan__Robusta,Japan,Robusta,2023-08-01,4,4117077.14,4179821.25,3853258.25,5039216.5
+Japan__Robusta,Japan,Robusta,2023-09-01,5,3337634.01,3710536.5,3419226.0,4382529.5
+Japan__Robusta,Japan,Robusta,2023-10-01,6,3217310.86,3224406.5,2935141.5,3824840.25
+Latvia__Arabica,Latvia,Arabica,2023-05-01,1,8917.96,6873.5,4559.88,14965.82
+Latvia__Arabica,Latvia,Arabica,2023-06-01,2,8163.18,6753.66,4838.77,13891.4
+Latvia__Arabica,Latvia,Arabica,2023-07-01,3,9399.52,5288.7,4316.05,10396.64
+Latvia__Arabica,Latvia,Arabica,2023-08-01,4,9106.83,5344.97,4479.1,10606.15
+Latvia__Arabica,Latvia,Arabica,2023-09-01,5,6983.1,4090.27,3521.67,7868.06
+Latvia__Arabica,Latvia,Arabica,2023-10-01,6,7141.03,3143.67,2758.59,5952.96
+Latvia__Robusta,Latvia,Robusta,2023-05-01,1,22236.06,18534.95,11802.11,43031.89
+Latvia__Robusta,Latvia,Robusta,2023-06-01,2,21290.17,18130.37,12502.83,39677.52
+Latvia__Robusta,Latvia,Robusta,2023-07-01,3,21176.14,15819.88,12524.03,33833.18
+Latvia__Robusta,Latvia,Robusta,2023-08-01,4,19477.85,15002.08,12260.04,32004.64
+Latvia__Robusta,Latvia,Robusta,2023-09-01,5,15562.02,10272.15,8653.68,20966.03
+Latvia__Robusta,Latvia,Robusta,2023-10-01,6,13993.07,8400.62,7244.58,16943.51
+Macau__Arabica,Macau,Arabica,2023-05-01,1,11323.56,6433.74,5825.82,8213.29
+Macau__Arabica,Macau,Arabica,2023-06-01,2,10791.37,7021.34,6479.77,9070.89
+Macau__Arabica,Macau,Arabica,2023-07-01,3,10175.55,7040.42,6727.14,9088.16
+Macau__Arabica,Macau,Arabica,2023-08-01,4,11304.3,6786.48,6447.87,8578.05
+Macau__Arabica,Macau,Arabica,2023-09-01,5,11143.13,5949.44,5625.52,7283.24
+Macau__Arabica,Macau,Arabica,2023-10-01,6,8191.34,5742.26,5435.13,7007.9
+Macau__Robusta,Macau,Robusta,2023-05-01,1,31812.96,20791.13,19399.73,26078.62
+Macau__Robusta,Macau,Robusta,2023-06-01,2,38296.42,21144.02,20029.22,26266.16
+Macau__Robusta,Macau,Robusta,2023-07-01,3,39705.74,20999.93,20539.93,25973.77
+Macau__Robusta,Macau,Robusta,2023-08-01,4,40948.82,20175.24,19643.43,24468.63
+Macau__Robusta,Macau,Robusta,2023-09-01,5,34719.14,18317.9,17802.06,21689.49
+Macau__Robusta,Macau,Robusta,2023-10-01,6,28995.99,17161.04,16689.96,20157.97
+Malaysia__Arabica,Malaysia,Arabica,2023-05-01,1,1111806.76,870282.19,792033.75,1061438.25
+Malaysia__Arabica,Malaysia,Arabica,2023-06-01,2,1150746.04,931736.5,852194.5,1155261.12
+Malaysia__Arabica,Malaysia,Arabica,2023-07-01,3,1363176.52,918548.38,853735.12,1141793.25
+Malaysia__Arabica,Malaysia,Arabica,2023-08-01,4,858915.35,845533.62,784149.75,1033684.81
+Malaysia__Arabica,Malaysia,Arabica,2023-09-01,5,843699.28,804779.69,745422.62,979223.94
+Malaysia__Arabica,Malaysia,Arabica,2023-10-01,6,1068976.7,627560.31,570611.69,767980.31
+Malaysia__Robusta,Malaysia,Robusta,2023-05-01,1,5600289.23,5073647.0,4668494.0,5770409.0
+Malaysia__Robusta,Malaysia,Robusta,2023-06-01,2,6298200.63,5300596.0,4886026.0,6092384.0
+Malaysia__Robusta,Malaysia,Robusta,2023-07-01,3,6328380.72,5414850.5,5067902.0,6282810.0
+Malaysia__Robusta,Malaysia,Robusta,2023-08-01,4,6265169.11,5059784.0,4726206.0,5794657.0
+Malaysia__Robusta,Malaysia,Robusta,2023-09-01,5,5239250.03,4534259.0,4228716.5,5143489.5
+Malaysia__Robusta,Malaysia,Robusta,2023-10-01,6,4293845.39,4464801.0,4149315.25,5086951.0
+Mexico__Arabica,Mexico,Arabica,2023-05-01,1,68352.89,55616.98,51425.72,66012.41
+Mexico__Arabica,Mexico,Arabica,2023-06-01,2,81774.48,58074.8,54143.39,69265.31
+Mexico__Arabica,Mexico,Arabica,2023-07-01,3,85992.17,56561.61,53468.83,66792.97
+Mexico__Arabica,Mexico,Arabica,2023-08-01,4,90717.94,56168.4,53091.96,66139.64
+Mexico__Arabica,Mexico,Arabica,2023-09-01,5,73157.14,55148.18,52026.35,64658.55
+Mexico__Arabica,Mexico,Arabica,2023-10-01,6,70469.11,51071.96,47811.69,59212.38
+Mexico__Robusta,Mexico,Robusta,2023-05-01,1,168862.71,98827.48,91438.67,116669.55
+Mexico__Robusta,Mexico,Robusta,2023-06-01,2,163017.42,101878.59,94861.9,120448.95
+Mexico__Robusta,Mexico,Robusta,2023-07-01,3,171020.4,102234.91,96723.66,120950.48
+Mexico__Robusta,Mexico,Robusta,2023-08-01,4,145925.98,101387.86,95887.05,119418.87
+Mexico__Robusta,Mexico,Robusta,2023-09-01,5,150897.78,96177.47,90550.23,111772.93
+Mexico__Robusta,Mexico,Robusta,2023-10-01,6,123349.32,93512.41,87739.27,108361.52
+Morocco__Arabica,Morocco,Arabica,2023-05-01,1,91045.97,128735.27,113530.39,175878.38
+Morocco__Arabica,Morocco,Arabica,2023-06-01,2,158200.24,123801.97,109772.04,165366.69
+Morocco__Arabica,Morocco,Arabica,2023-07-01,3,272035.45,112641.2,101897.05,147406.23
+Morocco__Arabica,Morocco,Arabica,2023-08-01,4,258991.54,96062.88,86933.11,123326.25
+Morocco__Arabica,Morocco,Arabica,2023-09-01,5,77112.02,117685.57,105761.42,155353.55
+Morocco__Arabica,Morocco,Arabica,2023-10-01,6,85090.83,80937.73,71532.15,106290.15
+Morocco__Robusta,Morocco,Robusta,2023-05-01,1,1563604.6,1505520.75,1375018.75,1731291.12
+Morocco__Robusta,Morocco,Robusta,2023-06-01,2,1575220.61,1714116.38,1572040.75,2026496.75
+Morocco__Robusta,Morocco,Robusta,2023-07-01,3,1780953.64,1733147.88,1618933.88,2059701.5
+Morocco__Robusta,Morocco,Robusta,2023-08-01,4,1515729.93,1644839.38,1529757.25,1925939.38
+Morocco__Robusta,Morocco,Robusta,2023-09-01,5,1502921.6,1354796.25,1256689.0,1551444.25
+Morocco__Robusta,Morocco,Robusta,2023-10-01,6,1285091.98,1248634.88,1147597.62,1439883.5
+Netherlands__Arabica,Netherlands,Arabica,2023-05-01,1,466009.59,441805.41,408688.16,529076.5
+Netherlands__Arabica,Netherlands,Arabica,2023-06-01,2,419973.69,490973.78,458128.25,602240.75
+Netherlands__Arabica,Netherlands,Arabica,2023-07-01,3,475488.54,493865.16,469598.44,607803.5
+Netherlands__Arabica,Netherlands,Arabica,2023-08-01,4,460527.92,477070.88,451892.31,581026.44
+Netherlands__Arabica,Netherlands,Arabica,2023-09-01,5,395048.17,430689.06,406070.81,514510.09
+Netherlands__Arabica,Netherlands,Arabica,2023-10-01,6,351751.77,420567.75,395686.0,500751.44
+Netherlands__Robusta,Netherlands,Robusta,2023-05-01,1,704003.93,606862.88,554216.31,728127.81
+Netherlands__Robusta,Netherlands,Robusta,2023-06-01,2,808064.06,668171.5,615452.12,818885.69
+Netherlands__Robusta,Netherlands,Robusta,2023-07-01,3,786322.83,675327.25,633516.44,831575.81
+Netherlands__Robusta,Netherlands,Robusta,2023-08-01,4,700531.5,661739.94,619303.31,809060.62
+Netherlands__Robusta,Netherlands,Robusta,2023-09-01,5,648605.48,606680.0,565977.31,728393.81
+Netherlands__Robusta,Netherlands,Robusta,2023-10-01,6,567990.73,582610.56,542815.12,695146.94
+New Zealand__Arabica,New Zealand,Arabica,2023-05-01,1,106122.23,90972.72,80787.98,117742.6
+New Zealand__Arabica,New Zealand,Arabica,2023-06-01,2,95781.08,95858.16,85727.31,124087.19
+New Zealand__Arabica,New Zealand,Arabica,2023-07-01,3,107668.06,99161.12,90626.52,128458.59
+New Zealand__Arabica,New Zealand,Arabica,2023-08-01,4,89175.67,96112.19,88003.83,122158.5
+New Zealand__Arabica,New Zealand,Arabica,2023-09-01,5,99638.58,92599.14,84885.3,116196.2
+New Zealand__Arabica,New Zealand,Arabica,2023-10-01,6,81489.28,80542.12,73669.56,100047.19
+New Zealand__Robusta,New Zealand,Robusta,2023-05-01,1,81647.29,84659.34,74992.72,109130.52
+New Zealand__Robusta,New Zealand,Robusta,2023-06-01,2,111485.69,97076.67,86586.84,127626.78
+New Zealand__Robusta,New Zealand,Robusta,2023-07-01,3,103186.86,97718.88,89193.58,127465.24
+New Zealand__Robusta,New Zealand,Robusta,2023-08-01,4,97994.89,96295.95,88088.73,123607.07
+New Zealand__Robusta,New Zealand,Robusta,2023-09-01,5,71948.49,85649.11,78624.6,107246.66
+New Zealand__Robusta,New Zealand,Robusta,2023-10-01,6,70206.46,75183.62,68410.9,94337.83
+Norway__Arabica,Norway,Arabica,2023-05-01,1,9649.0,11343.05,9996.29,14514.04
+Norway__Arabica,Norway,Arabica,2023-06-01,2,6712.61,12971.94,11448.9,16806.62
+Norway__Arabica,Norway,Arabica,2023-07-01,3,9519.95,13846.11,12592.53,18111.63
+Norway__Arabica,Norway,Arabica,2023-08-01,4,9462.25,13642.08,12370.62,17441.83
+Norway__Arabica,Norway,Arabica,2023-09-01,5,6629.29,10152.5,9136.1,12574.53
+Norway__Arabica,Norway,Arabica,2023-10-01,6,4370.18,9780.37,8662.84,12295.27
+Norway__Robusta,Norway,Robusta,2023-05-01,1,24039.1,33195.31,28780.08,42474.46
+Norway__Robusta,Norway,Robusta,2023-06-01,2,33505.91,34752.31,30173.24,44593.32
+Norway__Robusta,Norway,Robusta,2023-07-01,3,32920.37,35903.98,31877.47,46014.79
+Norway__Robusta,Norway,Robusta,2023-08-01,4,28707.48,36881.69,32954.55,46751.59
+Norway__Robusta,Norway,Robusta,2023-09-01,5,23566.81,31012.01,27770.21,38038.36
+Norway__Robusta,Norway,Robusta,2023-10-01,6,27070.59,26683.03,23241.79,33518.58
+Oman__Arabica,Oman,Arabica,2023-05-01,1,29.48,84.04,44.48,245.88
+Oman__Arabica,Oman,Arabica,2023-06-01,2,35.06,76.9,45.01,202.26
+Oman__Arabica,Oman,Arabica,2023-07-01,3,32.56,72.93,49.42,190.1
+Oman__Arabica,Oman,Arabica,2023-08-01,4,36.01,71.89,50.04,188.67
+Oman__Arabica,Oman,Arabica,2023-09-01,5,27.11,62.67,44.28,161.63
+Oman__Arabica,Oman,Arabica,2023-10-01,6,21.3,41.61,30.96,98.66
+Oman__Robusta,Oman,Robusta,2023-05-01,1,89.23,227.65,117.58,741.86
+Oman__Robusta,Oman,Robusta,2023-06-01,2,98.0,216.42,123.46,642.23
+Oman__Robusta,Oman,Robusta,2023-07-01,3,118.51,180.62,120.56,527.21
+Oman__Robusta,Oman,Robusta,2023-08-01,4,98.92,150.64,103.32,432.83
+Oman__Robusta,Oman,Robusta,2023-09-01,5,91.62,96.91,67.67,265.32
+Oman__Robusta,Oman,Robusta,2023-10-01,6,71.54,85.82,62.43,227.26
+Pakistan__Arabica,Pakistan,Arabica,2023-05-01,1,848.24,696.94,494.88,1393.28
+Pakistan__Arabica,Pakistan,Arabica,2023-06-01,2,904.42,823.97,632.29,1640.88
+Pakistan__Arabica,Pakistan,Arabica,2023-07-01,3,813.67,682.96,594.06,1283.48
+Pakistan__Arabica,Pakistan,Arabica,2023-08-01,4,662.3,588.83,530.29,1058.8
+Pakistan__Arabica,Pakistan,Arabica,2023-09-01,5,407.24,739.8,665.24,1385.89
+Pakistan__Arabica,Pakistan,Arabica,2023-10-01,6,555.9,655.43,615.58,1169.0
+Pakistan__Robusta,Pakistan,Robusta,2023-05-01,1,1934.64,1852.84,1183.72,4114.47
+Pakistan__Robusta,Pakistan,Robusta,2023-06-01,2,2093.91,1978.38,1370.74,4250.32
+Pakistan__Robusta,Pakistan,Robusta,2023-07-01,3,2584.5,1952.86,1551.56,4130.83
+Pakistan__Robusta,Pakistan,Robusta,2023-08-01,4,2295.46,1817.04,1486.08,3701.21
+Pakistan__Robusta,Pakistan,Robusta,2023-09-01,5,1993.02,1697.86,1415.04,3376.73
+Pakistan__Robusta,Pakistan,Robusta,2023-10-01,6,1781.67,1606.1,1395.02,3080.35
+Papua New Guinea__Arabica,Papua New Guinea,Arabica,2023-05-01,1,2.63,4.01,2.89,8.89
+Papua New Guinea__Arabica,Papua New Guinea,Arabica,2023-06-01,2,2.93,4.15,3.3,8.3
+Papua New Guinea__Arabica,Papua New Guinea,Arabica,2023-07-01,3,3.56,6.12,5.38,12.34
+Papua New Guinea__Arabica,Papua New Guinea,Arabica,2023-08-01,4,3.42,5.62,5.16,10.81
+Papua New Guinea__Arabica,Papua New Guinea,Arabica,2023-09-01,5,2.97,5.33,4.99,10.03
+Papua New Guinea__Arabica,Papua New Guinea,Arabica,2023-10-01,6,1.97,3.59,3.53,6.3
+Papua New Guinea__Robusta,Papua New Guinea,Robusta,2023-05-01,1,9.86,11.44,7.51,26.38
+Papua New Guinea__Robusta,Papua New Guinea,Robusta,2023-06-01,2,10.04,14.96,10.73,31.97
+Papua New Guinea__Robusta,Papua New Guinea,Robusta,2023-07-01,3,8.24,14.55,11.89,29.72
+Papua New Guinea__Robusta,Papua New Guinea,Robusta,2023-08-01,4,8.12,11.64,9.95,22.63
+Papua New Guinea__Robusta,Papua New Guinea,Robusta,2023-09-01,5,8.11,10.89,9.45,20.97
+Papua New Guinea__Robusta,Papua New Guinea,Robusta,2023-10-01,6,7.74,8.47,7.6,15.58
+Philippines__Arabica,Philippines,Arabica,2023-05-01,1,219645.24,268227.78,242656.84,365776.66
+Philippines__Arabica,Philippines,Arabica,2023-06-01,2,222831.96,270854.59,246658.02,364649.94
+Philippines__Arabica,Philippines,Arabica,2023-07-01,3,343608.99,264082.91,247808.86,351815.62
+Philippines__Arabica,Philippines,Arabica,2023-08-01,4,281534.03,263139.16,247193.52,348423.91
+Philippines__Arabica,Philippines,Arabica,2023-09-01,5,218352.49,251468.47,235331.98,327860.69
+Philippines__Arabica,Philippines,Arabica,2023-10-01,6,240404.68,225064.53,209598.23,286284.44
+Philippines__Robusta,Philippines,Robusta,2023-05-01,1,1459145.03,1308583.12,1180031.25,1737154.12
+Philippines__Robusta,Philippines,Robusta,2023-06-01,2,1558854.87,1434720.0,1309148.5,1928461.0
+Philippines__Robusta,Philippines,Robusta,2023-07-01,3,1523002.21,1507375.5,1435732.88,2056535.5
+Philippines__Robusta,Philippines,Robusta,2023-08-01,4,1547813.3,1511495.38,1446767.25,2054686.88
+Philippines__Robusta,Philippines,Robusta,2023-09-01,5,1298779.8,1365905.25,1298684.5,1800587.5
+Philippines__Robusta,Philippines,Robusta,2023-10-01,6,1165801.09,1230109.25,1167073.38,1581297.12
+Poland__Arabica,Poland,Arabica,2023-05-01,1,27128.07,24744.7,21722.54,39936.62
+Poland__Arabica,Poland,Arabica,2023-06-01,2,24175.46,24006.33,21906.85,37243.45
+Poland__Arabica,Poland,Arabica,2023-07-01,3,37824.2,25422.64,24851.9,39383.43
+Poland__Arabica,Poland,Arabica,2023-08-01,4,27082.28,27487.22,27128.54,42789.55
+Poland__Arabica,Poland,Arabica,2023-09-01,5,30232.35,24060.91,23908.25,36277.53
+Poland__Arabica,Poland,Arabica,2023-10-01,6,22131.72,24395.77,24787.59,36297.08
+Poland__Robusta,Poland,Robusta,2023-05-01,1,80796.62,83914.84,76558.88,132324.02
+Poland__Robusta,Poland,Robusta,2023-06-01,2,86861.5,95003.86,89858.77,149409.89
+Poland__Robusta,Poland,Robusta,2023-07-01,3,102539.64,96213.06,98053.17,150217.69
+Poland__Robusta,Poland,Robusta,2023-08-01,4,84543.08,86220.9,88416.97,130372.94
+Poland__Robusta,Poland,Robusta,2023-09-01,5,67659.92,91262.6,93928.47,138793.97
+Poland__Robusta,Poland,Robusta,2023-10-01,6,69202.9,79092.98,83551.34,115675.44
+Portugal__Arabica,Portugal,Arabica,2023-05-01,1,156849.5,154000.0,136480.42,215383.25
+Portugal__Arabica,Portugal,Arabica,2023-06-01,2,184589.55,149511.23,133794.33,206889.41
+Portugal__Arabica,Portugal,Arabica,2023-07-01,3,157772.45,163601.2,153141.91,230622.5
+Portugal__Arabica,Portugal,Arabica,2023-08-01,4,127388.24,134757.56,125562.59,182482.31
+Portugal__Arabica,Portugal,Arabica,2023-09-01,5,145705.4,137446.34,128295.4,186404.53
+Portugal__Arabica,Portugal,Arabica,2023-10-01,6,124877.57,120294.55,112561.09,160556.56
+Portugal__Robusta,Portugal,Robusta,2023-05-01,1,450549.51,423666.66,377082.94,583822.56
+Portugal__Robusta,Portugal,Robusta,2023-06-01,2,400417.91,445622.69,401634.0,619332.25
+Portugal__Robusta,Portugal,Robusta,2023-07-01,3,546821.61,453813.31,425139.09,633268.75
+Portugal__Robusta,Portugal,Robusta,2023-08-01,4,461089.9,431816.78,404260.91,594401.31
+Portugal__Robusta,Portugal,Robusta,2023-09-01,5,412606.33,398097.06,373195.19,538712.12
+Portugal__Robusta,Portugal,Robusta,2023-10-01,6,353807.88,367884.06,347798.78,489743.41
+Romania__Arabica,Romania,Arabica,2023-05-01,1,25726.2,22094.44,19593.29,29012.78
+Romania__Arabica,Romania,Arabica,2023-06-01,2,26676.5,25790.45,23135.35,34758.07
+Romania__Arabica,Romania,Arabica,2023-07-01,3,27580.55,28000.32,26191.4,38974.63
+Romania__Arabica,Romania,Arabica,2023-08-01,4,21303.04,22942.57,21356.44,30570.92
+Romania__Arabica,Romania,Arabica,2023-09-01,5,26119.83,21068.73,19652.25,27931.21
+Romania__Arabica,Romania,Arabica,2023-10-01,6,17255.32,19302.22,18060.27,25522.0
+Romania__Robusta,Romania,Robusta,2023-05-01,1,64815.76,59548.98,52447.45,79790.21
+Romania__Robusta,Romania,Robusta,2023-06-01,2,83414.27,68972.77,61813.0,95231.81
+Romania__Robusta,Romania,Robusta,2023-07-01,3,76043.94,66928.91,61720.99,92177.37
+Romania__Robusta,Romania,Robusta,2023-08-01,4,76887.07,59216.67,54767.2,79502.34
+Romania__Robusta,Romania,Robusta,2023-09-01,5,69943.58,54595.89,50585.29,72721.0
+Romania__Robusta,Romania,Robusta,2023-10-01,6,59409.68,47229.52,43762.23,62715.61
+Russia__Arabica,Russia,Arabica,2023-05-01,1,433100.69,504904.66,449265.97,776058.44
+Russia__Arabica,Russia,Arabica,2023-06-01,2,474138.16,574610.62,527306.44,878050.25
+Russia__Arabica,Russia,Arabica,2023-07-01,3,375251.87,491792.94,481836.25,732065.25
+Russia__Arabica,Russia,Arabica,2023-08-01,4,382103.73,433792.62,431501.84,637548.12
+Russia__Arabica,Russia,Arabica,2023-09-01,5,381257.52,448364.12,444962.75,668967.81
+Russia__Arabica,Russia,Arabica,2023-10-01,6,343583.96,382184.47,389715.31,555108.69
+Russia__Robusta,Russia,Robusta,2023-05-01,1,1350515.88,1335263.25,1182809.62,2124907.25
+Russia__Robusta,Russia,Robusta,2023-06-01,2,1380848.59,1357022.88,1246524.25,2087153.0
+Russia__Robusta,Russia,Robusta,2023-07-01,3,1499425.31,1331725.38,1299833.0,2043930.12
+Russia__Robusta,Russia,Robusta,2023-08-01,4,1320595.21,1236697.5,1220558.5,1883310.38
+Russia__Robusta,Russia,Robusta,2023-09-01,5,1064040.55,1157257.0,1148176.75,1754276.88
+Russia__Robusta,Russia,Robusta,2023-10-01,6,1087401.33,986634.0,1004500.19,1454259.25
+Saudi Arabia__Arabica,Saudi Arabia,Arabica,2023-05-01,1,36740.11,50498.43,49928.44,70283.59
+Saudi Arabia__Arabica,Saudi Arabia,Arabica,2023-06-01,2,46763.13,50079.23,51334.82,67630.72
+Saudi Arabia__Arabica,Saudi Arabia,Arabica,2023-07-01,3,49637.73,48116.92,52078.23,63443.15
+Saudi Arabia__Arabica,Saudi Arabia,Arabica,2023-08-01,4,33527.3,47288.02,51181.33,61282.85
+Saudi Arabia__Arabica,Saudi Arabia,Arabica,2023-09-01,5,38754.01,35570.57,38353.16,44468.04
+Saudi Arabia__Arabica,Saudi Arabia,Arabica,2023-10-01,6,27530.73,33189.58,36213.65,41720.31
+Saudi Arabia__Robusta,Saudi Arabia,Robusta,2023-05-01,1,122209.46,149829.11,145148.05,207907.44
+Saudi Arabia__Robusta,Saudi Arabia,Robusta,2023-06-01,2,140096.53,152209.19,153341.55,206656.92
+Saudi Arabia__Robusta,Saudi Arabia,Robusta,2023-07-01,3,138501.26,148338.81,159319.41,198101.94
+Saudi Arabia__Robusta,Saudi Arabia,Robusta,2023-08-01,4,119003.07,149101.72,160719.72,197228.77
+Saudi Arabia__Robusta,Saudi Arabia,Robusta,2023-09-01,5,110581.17,106548.64,113751.15,134700.0
+Saudi Arabia__Robusta,Saudi Arabia,Robusta,2023-10-01,6,108329.89,101478.69,109293.41,128239.62
+Singapore__Arabica,Singapore,Arabica,2023-05-01,1,566252.5,545526.19,496452.44,691941.75
+Singapore__Arabica,Singapore,Arabica,2023-06-01,2,693199.02,568712.38,520866.47,727090.44
+Singapore__Arabica,Singapore,Arabica,2023-07-01,3,632248.3,563300.0,526034.19,724628.12
+Singapore__Arabica,Singapore,Arabica,2023-08-01,4,597831.69,524254.28,489645.34,666471.0
+Singapore__Arabica,Singapore,Arabica,2023-09-01,5,509024.01,503164.59,469796.0,637450.25
+Singapore__Arabica,Singapore,Arabica,2023-10-01,6,355807.21,460304.41,429844.59,579527.88
+Singapore__Robusta,Singapore,Robusta,2023-05-01,1,1121470.45,1118680.0,1010270.25,1379729.12
+Singapore__Robusta,Singapore,Robusta,2023-06-01,2,1312133.4,1289988.25,1170426.12,1637094.5
+Singapore__Robusta,Singapore,Robusta,2023-07-01,3,1492280.92,1272749.75,1177381.75,1621927.25
+Singapore__Robusta,Singapore,Robusta,2023-08-01,4,1438471.8,1232582.25,1139657.75,1562545.0
+Singapore__Robusta,Singapore,Robusta,2023-09-01,5,1164221.88,1092150.12,1011355.69,1361020.0
+Singapore__Robusta,Singapore,Robusta,2023-10-01,6,1207199.68,978124.44,902344.25,1216815.0
+South Africa__Arabica,South Africa,Arabica,2023-05-01,1,14570.45,17278.57,13451.39,34132.28
+South Africa__Arabica,South Africa,Arabica,2023-06-01,2,15801.95,17150.99,13921.88,32127.82
+South Africa__Arabica,South Africa,Arabica,2023-07-01,3,16955.46,22255.86,19124.77,40190.58
+South Africa__Arabica,South Africa,Arabica,2023-08-01,4,17833.93,20007.38,17645.32,34578.12
+South Africa__Arabica,South Africa,Arabica,2023-09-01,5,14609.66,27753.84,24281.46,48522.44
+South Africa__Arabica,South Africa,Arabica,2023-10-01,6,10414.21,20965.19,19058.88,34603.06
+South Africa__Robusta,South Africa,Robusta,2023-05-01,1,48597.96,54054.96,42318.99,107768.73
+South Africa__Robusta,South Africa,Robusta,2023-06-01,2,50659.35,61900.54,50233.54,117401.62
+South Africa__Robusta,South Africa,Robusta,2023-07-01,3,56519.61,74917.73,64760.44,137233.11
+South Africa__Robusta,South Africa,Robusta,2023-08-01,4,47501.32,72404.55,64114.64,126603.63
+South Africa__Robusta,South Africa,Robusta,2023-09-01,5,49639.11,72080.46,64484.16,122838.18
+South Africa__Robusta,South Africa,Robusta,2023-10-01,6,46614.75,65675.84,60054.39,108860.77
+South Korea__Arabica,South Korea,Arabica,2023-05-01,1,596638.11,477763.88,430750.69,556442.25
+South Korea__Arabica,South Korea,Arabica,2023-06-01,2,613018.36,529210.25,478280.81,628823.19
+South Korea__Arabica,South Korea,Arabica,2023-07-01,3,512337.97,539734.44,497358.97,647278.12
+South Korea__Arabica,South Korea,Arabica,2023-08-01,4,660345.27,517702.97,476248.56,615280.19
+South Korea__Arabica,South Korea,Arabica,2023-09-01,5,537486.93,433055.22,397862.12,504131.94
+South Korea__Arabica,South Korea,Arabica,2023-10-01,6,439845.65,412543.38,377138.31,482376.0
+South Korea__Robusta,South Korea,Robusta,2023-05-01,1,593434.31,495132.78,452027.25,561520.38
+South Korea__Robusta,South Korea,Robusta,2023-06-01,2,500248.96,578581.31,531550.62,676675.94
+South Korea__Robusta,South Korea,Robusta,2023-07-01,3,583375.83,572150.5,532996.31,671389.5
+South Korea__Robusta,South Korea,Robusta,2023-08-01,4,503738.59,531567.31,493810.5,616417.81
+South Korea__Robusta,South Korea,Robusta,2023-09-01,5,562725.44,504590.81,468600.81,582496.12
+South Korea__Robusta,South Korea,Robusta,2023-10-01,6,482276.23,439925.19,405612.94,506001.31
+Spain__Arabica,Spain,Arabica,2023-05-01,1,329512.02,415397.72,383197.25,654529.62
+Spain__Arabica,Spain,Arabica,2023-06-01,2,366277.44,458234.88,440369.28,711085.75
+Spain__Arabica,Spain,Arabica,2023-07-01,3,289697.83,454060.5,468697.81,695560.75
+Spain__Arabica,Spain,Arabica,2023-08-01,4,307998.66,463661.62,479388.22,706738.62
+Spain__Arabica,Spain,Arabica,2023-09-01,5,214140.66,270340.28,275037.31,397959.66
+Spain__Arabica,Spain,Arabica,2023-10-01,6,224238.89,275915.56,283107.03,404775.16
+Spain__Robusta,Spain,Robusta,2023-05-01,1,549189.29,776600.38,711619.0,1240932.88
+Spain__Robusta,Spain,Robusta,2023-06-01,2,589173.23,837839.88,802685.62,1312963.25
+Spain__Robusta,Spain,Robusta,2023-07-01,3,579289.21,813028.5,834560.69,1253324.62
+Spain__Robusta,Spain,Robusta,2023-08-01,4,572133.24,826482.62,848802.5,1267953.38
+Spain__Robusta,Spain,Robusta,2023-09-01,5,507019.26,472608.62,476632.5,703826.25
+Spain__Robusta,Spain,Robusta,2023-10-01,6,385921.78,480269.53,488954.25,716313.75
+Sweden__Arabica,Sweden,Arabica,2023-05-01,1,2042.05,5551.33,4196.18,12984.63
+Sweden__Arabica,Sweden,Arabica,2023-06-01,2,3117.63,7245.72,5357.17,16366.38
+Sweden__Arabica,Sweden,Arabica,2023-07-01,3,2038.09,7789.83,6095.65,16748.97
+Sweden__Arabica,Sweden,Arabica,2023-08-01,4,2233.77,7489.96,6022.21,14984.06
+Sweden__Arabica,Sweden,Arabica,2023-09-01,5,1697.54,7142.37,5832.15,13713.96
+Sweden__Arabica,Sweden,Arabica,2023-10-01,6,2219.37,6800.41,5643.93,12716.49
+Sweden__Robusta,Sweden,Robusta,2023-05-01,1,7586.03,17408.39,13203.4,40520.98
+Sweden__Robusta,Sweden,Robusta,2023-06-01,2,7002.97,22225.51,16541.99,50243.5
+Sweden__Robusta,Sweden,Robusta,2023-07-01,3,8067.52,22856.29,18047.39,48623.84
+Sweden__Robusta,Sweden,Robusta,2023-08-01,4,6795.24,21198.99,17200.52,42431.22
+Sweden__Robusta,Sweden,Robusta,2023-09-01,5,7083.37,22701.21,18481.01,43987.88
+Sweden__Robusta,Sweden,Robusta,2023-10-01,6,6378.85,19466.56,16181.71,37159.33
+Switzerland__Arabica,Switzerland,Arabica,2023-05-01,1,2134.87,2123.42,1621.96,3880.05
+Switzerland__Arabica,Switzerland,Arabica,2023-06-01,2,2241.39,2217.8,1826.56,3909.76
+Switzerland__Arabica,Switzerland,Arabica,2023-07-01,3,2775.38,2135.77,1991.06,3751.4
+Switzerland__Arabica,Switzerland,Arabica,2023-08-01,4,1976.74,1806.26,1768.57,3091.94
+Switzerland__Arabica,Switzerland,Arabica,2023-09-01,5,1820.53,2286.51,2240.74,4049.53
+Switzerland__Arabica,Switzerland,Arabica,2023-10-01,6,1622.42,1986.36,2045.53,3368.25
+Switzerland__Robusta,Switzerland,Robusta,2023-05-01,1,5995.98,7031.56,5319.65,12844.31
+Switzerland__Robusta,Switzerland,Robusta,2023-06-01,2,5967.71,6898.18,5632.95,12073.81
+Switzerland__Robusta,Switzerland,Robusta,2023-07-01,3,7015.32,6435.66,5952.96,11193.57
+Switzerland__Robusta,Switzerland,Robusta,2023-08-01,4,6910.27,6094.87,5869.03,10518.82
+Switzerland__Robusta,Switzerland,Robusta,2023-09-01,5,6315.88,6378.16,6244.94,11076.6
+Switzerland__Robusta,Switzerland,Robusta,2023-10-01,6,5125.32,5592.13,5734.41,9348.72
+Taiwan__Arabica,Taiwan,Arabica,2023-05-01,1,352362.47,374434.0,338241.34,439709.59
+Taiwan__Arabica,Taiwan,Arabica,2023-06-01,2,473420.12,386774.38,349981.81,458583.31
+Taiwan__Arabica,Taiwan,Arabica,2023-07-01,3,365960.63,402828.5,371454.62,485877.53
+Taiwan__Arabica,Taiwan,Arabica,2023-08-01,4,448464.48,393291.41,362112.88,471158.19
+Taiwan__Arabica,Taiwan,Arabica,2023-09-01,5,414713.45,376736.81,346359.59,447479.03
+Taiwan__Arabica,Taiwan,Arabica,2023-10-01,6,347883.38,277694.53,252042.78,325765.94
+Taiwan__Robusta,Taiwan,Robusta,2023-05-01,1,1201448.67,1259794.5,1141723.5,1441195.5
+Taiwan__Robusta,Taiwan,Robusta,2023-06-01,2,1343225.93,1367221.5,1242542.25,1587698.12
+Taiwan__Robusta,Taiwan,Robusta,2023-07-01,3,1395720.55,1401091.88,1297743.5,1642467.75
+Taiwan__Robusta,Taiwan,Robusta,2023-08-01,4,1191380.35,1314876.62,1216485.5,1523039.25
+Taiwan__Robusta,Taiwan,Robusta,2023-09-01,5,1058621.03,1201714.62,1112995.38,1377190.62
+Taiwan__Robusta,Taiwan,Robusta,2023-10-01,6,1071240.56,1076689.25,994421.56,1229624.88
+Thailand__Arabica,Thailand,Arabica,2023-05-01,1,271199.79,293336.59,254167.39,516160.44
+Thailand__Arabica,Thailand,Arabica,2023-06-01,2,273145.4,286906.5,261426.98,469148.12
+Thailand__Arabica,Thailand,Arabica,2023-07-01,3,324515.05,356938.69,350127.38,594701.88
+Thailand__Arabica,Thailand,Arabica,2023-08-01,4,355458.1,369229.91,365026.06,609289.81
+Thailand__Arabica,Thailand,Arabica,2023-09-01,5,282756.4,321347.62,320781.5,511992.72
+Thailand__Arabica,Thailand,Arabica,2023-10-01,6,234850.84,342821.94,348806.56,545181.88
+Thailand__Robusta,Thailand,Robusta,2023-05-01,1,2282489.77,2725745.5,2367927.25,4840601.5
+Thailand__Robusta,Thailand,Robusta,2023-06-01,2,2667495.87,3115899.0,2823444.0,5337071.5
+Thailand__Robusta,Thailand,Robusta,2023-07-01,3,2645746.29,3006208.25,2940330.25,4997913.0
+Thailand__Robusta,Thailand,Robusta,2023-08-01,4,2166745.79,2684971.5,2650468.5,4299715.0
+Thailand__Robusta,Thailand,Robusta,2023-09-01,5,2182158.88,2591649.5,2564929.5,4106621.75
+Thailand__Robusta,Thailand,Robusta,2023-10-01,6,1943606.58,2407433.5,2435186.75,3723237.25
+Timor-Leste__Arabica,Timor-Leste,Arabica,2023-05-01,1,47480.15,58407.45,34578.09,148928.48
+Timor-Leste__Arabica,Timor-Leste,Arabica,2023-06-01,2,62111.88,52946.24,34095.32,123780.48
+Timor-Leste__Arabica,Timor-Leste,Arabica,2023-07-01,3,64673.03,48480.16,36336.67,111115.16
+Timor-Leste__Arabica,Timor-Leste,Arabica,2023-08-01,4,38687.98,43025.12,33622.11,96770.62
+Timor-Leste__Arabica,Timor-Leste,Arabica,2023-09-01,5,45151.33,35022.94,28244.03,77098.94
+Timor-Leste__Arabica,Timor-Leste,Arabica,2023-10-01,6,39495.37,26723.7,22339.26,57290.42
+Timor-Leste__Robusta,Timor-Leste,Robusta,2023-05-01,1,138825.43,136330.05,78482.04,367264.31
+Timor-Leste__Robusta,Timor-Leste,Robusta,2023-06-01,2,153613.73,154399.7,97006.33,395962.31
+Timor-Leste__Robusta,Timor-Leste,Robusta,2023-07-01,3,145878.31,132566.27,98140.17,329521.44
+Timor-Leste__Robusta,Timor-Leste,Robusta,2023-08-01,4,155242.11,120537.31,93091.36,295682.94
+Timor-Leste__Robusta,Timor-Leste,Robusta,2023-09-01,5,136222.66,93620.47,74868.02,222940.69
+Timor-Leste__Robusta,Timor-Leste,Robusta,2023-10-01,6,119309.31,70636.91,59069.62,162227.14
+Turkey__Arabica,Turkey,Arabica,2023-05-01,1,51377.61,11819.51,11127.5,14443.21
+Turkey__Arabica,Turkey,Arabica,2023-06-01,2,59952.94,12154.83,11591.03,14808.32
+Turkey__Arabica,Turkey,Arabica,2023-07-01,3,53525.85,11850.8,11565.72,14251.96
+Turkey__Arabica,Turkey,Arabica,2023-08-01,4,42007.94,12164.48,11936.86,14776.38
+Turkey__Arabica,Turkey,Arabica,2023-09-01,5,49438.24,10020.83,9703.17,11649.08
+Turkey__Arabica,Turkey,Arabica,2023-10-01,6,38514.23,9252.86,8883.26,10844.71
+Turkey__Robusta,Turkey,Robusta,2023-05-01,1,145395.49,35049.33,33069.49,43202.83
+Turkey__Robusta,Turkey,Robusta,2023-06-01,2,144075.98,35391.67,33740.8,43242.27
+Turkey__Robusta,Turkey,Robusta,2023-07-01,3,154448.74,35340.4,34603.65,43134.73
+Turkey__Robusta,Turkey,Robusta,2023-08-01,4,144281.72,35123.41,34309.78,42590.26
+Turkey__Robusta,Turkey,Robusta,2023-09-01,5,118268.31,28068.31,26902.98,32702.55
+Turkey__Robusta,Turkey,Robusta,2023-10-01,6,119005.18,25702.11,24390.52,30472.71
+Ukraine__Arabica,Ukraine,Arabica,2023-05-01,1,3.25,4036.91,3438.65,5692.73
+Ukraine__Arabica,Ukraine,Arabica,2023-06-01,2,4.29,4908.31,4163.97,6914.5
+Ukraine__Arabica,Ukraine,Arabica,2023-07-01,3,3.03,5367.38,4712.54,7508.7
+Ukraine__Arabica,Ukraine,Arabica,2023-08-01,4,3.13,5313.46,4709.15,7166.46
+Ukraine__Arabica,Ukraine,Arabica,2023-09-01,5,2.42,4852.34,4332.21,6333.16
+Ukraine__Arabica,Ukraine,Arabica,2023-10-01,6,2.24,4097.85,3630.75,5331.98
+Ukraine__Robusta,Ukraine,Robusta,2023-05-01,1,10.42,13737.72,11652.53,19794.06
+Ukraine__Robusta,Ukraine,Robusta,2023-06-01,2,10.3,15149.6,12898.66,21385.36
+Ukraine__Robusta,Ukraine,Robusta,2023-07-01,3,11.31,15507.56,13600.05,21299.89
+Ukraine__Robusta,Ukraine,Robusta,2023-08-01,4,12.03,15778.34,13970.08,21116.95
+Ukraine__Robusta,Ukraine,Robusta,2023-09-01,5,9.46,13505.4,12027.93,17455.4
+Ukraine__Robusta,Ukraine,Robusta,2023-10-01,6,8.96,12720.11,11248.21,16476.89
+United Arab Emirates__Arabica,United Arab Emirates,Arabica,2023-05-01,1,340461.58,101892.87,95453.77,122737.59
+United Arab Emirates__Arabica,United Arab Emirates,Arabica,2023-06-01,2,468758.81,105999.73,100758.14,128584.23
+United Arab Emirates__Arabica,United Arab Emirates,Arabica,2023-07-01,3,426760.69,105904.44,103133.68,128592.94
+United Arab Emirates__Arabica,United Arab Emirates,Arabica,2023-08-01,4,412543.77,100890.73,97141.41,119289.22
+United Arab Emirates__Arabica,United Arab Emirates,Arabica,2023-09-01,5,312718.62,81845.9,76972.43,95100.31
+United Arab Emirates__Arabica,United Arab Emirates,Arabica,2023-10-01,6,302259.22,78589.74,73312.27,92209.38
+United Arab Emirates__Robusta,United Arab Emirates,Robusta,2023-05-01,1,1081206.47,302605.97,283489.88,364758.44
+United Arab Emirates__Robusta,United Arab Emirates,Robusta,2023-06-01,2,1311385.29,309653.56,293204.31,373416.28
+United Arab Emirates__Robusta,United Arab Emirates,Robusta,2023-07-01,3,1315899.4,309014.0,298611.38,372227.69
+United Arab Emirates__Robusta,United Arab Emirates,Robusta,2023-08-01,4,1122513.71,305475.62,294074.66,364700.0
+United Arab Emirates__Robusta,United Arab Emirates,Robusta,2023-09-01,5,1110493.26,244216.95,229633.58,282127.03
+United Arab Emirates__Robusta,United Arab Emirates,Robusta,2023-10-01,6,885841.19,231206.08,214990.66,270475.66
+United Kingdom__Arabica,United Kingdom,Arabica,2023-05-01,1,637592.95,851592.5,744016.38,1067148.62
+United Kingdom__Arabica,United Kingdom,Arabica,2023-06-01,2,711016.77,900898.88,783586.81,1133335.62
+United Kingdom__Arabica,United Kingdom,Arabica,2023-07-01,3,841239.79,941352.19,832742.44,1188513.0
+United Kingdom__Arabica,United Kingdom,Arabica,2023-08-01,4,648964.31,949113.56,844410.31,1185327.75
+United Kingdom__Arabica,United Kingdom,Arabica,2023-09-01,5,578664.86,923722.5,825411.38,1137472.0
+United Kingdom__Arabica,United Kingdom,Arabica,2023-10-01,6,458951.22,854723.31,763215.5,1044398.38
+United Kingdom__Robusta,United Kingdom,Robusta,2023-05-01,1,960731.8,1277538.62,1116457.88,1596635.38
+United Kingdom__Robusta,United Kingdom,Robusta,2023-06-01,2,1177030.11,1405949.25,1221148.88,1778598.88
+United Kingdom__Robusta,United Kingdom,Robusta,2023-07-01,3,1100628.65,1471087.25,1303322.25,1870514.0
+United Kingdom__Robusta,United Kingdom,Robusta,2023-08-01,4,1034337.13,1418289.0,1263266.62,1763516.0
+United Kingdom__Robusta,United Kingdom,Robusta,2023-09-01,5,854111.47,1402384.5,1253196.75,1725395.25
+United Kingdom__Robusta,United Kingdom,Robusta,2023-10-01,6,898130.0,1280815.25,1143095.25,1564149.25
+United States__Arabica,United States,Arabica,2023-05-01,1,9311090.78,9348192.0,8567305.0,10741228.0
+United States__Arabica,United States,Arabica,2023-06-01,2,9980842.84,9839199.0,9016032.0,11455676.0
+United States__Arabica,United States,Arabica,2023-07-01,3,10324020.68,10094897.0,9397336.0,11893584.0
+United States__Arabica,United States,Arabica,2023-08-01,4,9063370.37,9765702.0,9074380.0,11403530.0
+United States__Arabica,United States,Arabica,2023-09-01,5,8599706.6,9022810.0,8376940.5,10398828.0
+United States__Arabica,United States,Arabica,2023-10-01,6,7900880.47,7458034.0,6857557.5,8567918.0
+United States__Robusta,United States,Robusta,2023-05-01,1,11579398.29,11280697.0,10320935.0,12967248.0
+United States__Robusta,United States,Robusta,2023-06-01,2,12779355.69,12208794.0,11179575.0,14305932.0
+United States__Robusta,United States,Robusta,2023-07-01,3,13186736.63,12160546.0,11294152.0,14303013.0
+United States__Robusta,United States,Robusta,2023-08-01,4,10845650.85,11796324.0,10940802.0,13770351.0
+United States__Robusta,United States,Robusta,2023-09-01,5,10132877.53,10731890.0,9946506.0,12352848.0
+United States__Robusta,United States,Robusta,2023-10-01,6,9365890.52,9615675.0,8867309.0,11038207.0
+Vietnam__Arabica,Vietnam,Arabica,2023-05-01,1,558208.97,360413.66,338646.72,401141.31
+Vietnam__Arabica,Vietnam,Arabica,2023-06-01,2,483004.6,368976.44,348479.75,412946.84
+Vietnam__Arabica,Vietnam,Arabica,2023-07-01,3,628508.44,372720.72,357783.88,420042.25
+Vietnam__Arabica,Vietnam,Arabica,2023-08-01,4,414294.33,357085.44,338493.03,394719.25
+Vietnam__Arabica,Vietnam,Arabica,2023-09-01,5,408004.07,344633.06,324934.09,378234.38
+Vietnam__Arabica,Vietnam,Arabica,2023-10-01,6,505810.04,324394.41,302701.78,354039.06
+Vietnam__Robusta,Vietnam,Robusta,2023-05-01,1,1437367.57,1063888.75,1001391.62,1177848.88
+Vietnam__Robusta,Vietnam,Robusta,2023-06-01,2,1909948.11,1098233.0,1041047.19,1227139.0
+Vietnam__Robusta,Vietnam,Robusta,2023-07-01,3,1961922.36,1103035.12,1058534.0,1236297.75
+Vietnam__Robusta,Vietnam,Robusta,2023-08-01,4,1636312.24,1092352.12,1043445.62,1216342.75
+Vietnam__Robusta,Vietnam,Robusta,2023-09-01,5,1460895.63,1014071.5,956817.56,1106343.12
+Vietnam__Robusta,Vietnam,Robusta,2023-10-01,6,1244821.71,947376.38,882020.88,1030769.0

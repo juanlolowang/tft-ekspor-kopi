@@ -61,19 +61,24 @@ LAG_PERIODS = [1, 3, 6, 12]
 CLUSTER_K_RANGE = range(2, 8)  # Cari optimal K dari 2 sampai 7
 DTW_METRIC = "dtw"
 CLUSTERING_RANDOM_STATE = 42
+CLUSTER_LABELS = {
+    0: "Pasar Utama",
+    1: "Pasar Berkembang",
+}
 
 # ─────────────────────────────────────────────
 # TFT Model
 # ─────────────────────────────────────────────
 TFT_MAX_ENCODER_LENGTH = 24       # 24 bulan lookback
 TFT_MAX_PREDICTION_LENGTH = 6    # 6 bulan forecast horizon
-TFT_HIDDEN_SIZE = 64
+TFT_HIDDEN_SIZE = 32
+TFT_HIDDEN_CONTINUOUS_SIZE = 16
 TFT_ATTENTION_HEAD_SIZE = 4
-TFT_DROPOUT = 0.1
-TFT_LEARNING_RATE = 0.001
+TFT_DROPOUT = 0.15
+TFT_LEARNING_RATE = 0.003
 TFT_BATCH_SIZE = 64
-TFT_MAX_EPOCHS = 100
-TFT_EARLY_STOP_PATIENCE = 10
+TFT_MAX_EPOCHS = 50              # Sesuai Laporan Bab IV (50 epoch)
+TFT_EARLY_STOP_PATIENCE = 12
 TFT_GRADIENT_CLIP = 0.1
 
 # ─────────────────────────────────────────────
@@ -91,7 +96,13 @@ LSTM_BATCH_SIZE = 32
 # ─────────────────────────────────────────────
 RAW_DATA_FILE = RAW_DIR / "ekspor_kopi_indonesia.csv"
 PROCESSED_DATA_FILE = PROCESSED_DIR / "ekspor_kopi_processed.csv"
+NORMALIZED_DATA_FILE = PROCESSED_DIR / "ekspor_kopi_normalized.csv"
+MINMAX_SCALER_PATH = MODEL_DIR / "minmax_scaler.pkl"
 CLUSTERING_RESULTS_FILE = RESULTS_DIR / "clustering_results.csv"
 EVALUATION_RESULTS_FILE = RESULTS_DIR / "evaluation_results.csv"
+TFT_PREDICTIONS_FILE = RESULTS_DIR / "tft_predictions.csv"
+TFT_FUTURE_FORECAST_FILE = RESULTS_DIR / "tft_future_forecast.csv"
+TFT_IMPORTANCE_FILE = RESULTS_DIR / "tft_variable_importance.csv"
+TFT_LOSS_HISTORY_FILE = RESULTS_DIR / "tft_loss_history.csv"
 TFT_MODEL_PATH = MODEL_DIR / "tft_best.ckpt"
 LSTM_MODEL_PATH = MODEL_DIR / "lstm_best.pt"

@@ -144,11 +144,12 @@ def generate_dataset() -> pd.DataFrame:
     usd_idr_rate = _generate_usd_idr_rate(dates, rng)
     
     country_params = _country_base_params()
+    start_year = dates.min().year
     records = []
     
     for country in config.COUNTRIES:
         params = country_params[country]
-        base_vol = params["base_volume"]
+        base_vol_ton = params["base_volume"] / 1000.0  # Konversi kg → ton
         growth = params["growth"]
         arabica_pref = params["arabica_pref"]
         
@@ -160,28 +161,28 @@ def generate_dataset() -> pd.DataFrame:
                 type_ratio = 1.0 - arabica_pref
             
             for i, date in enumerate(dates):
-                year_idx = (date.year - 2010)
+                year_idx = date.year - start_year
                 month = date.month
                 
-                # Base volume dengan growth
+                # Base volume (ton) dengan growth
                 trend_factor = (1 + growth) ** year_idx
-                vol = base_vol * type_ratio * trend_factor
+                vol_ton = base_vol_ton * type_ratio * trend_factor
                 
                 # Seasonal
-                vol *= _seasonal_factor(month)
+                vol_ton *= _seasonal_factor(month)
                 
                 # COVID impact
-                vol *= _covid_factor(date)
+                vol_ton *= _covid_factor(date)
                 
                 # Country-specific noise
                 noise = rng.normal(1.0, 0.08)
-                vol *= noise
+                vol_ton *= noise
                 
                 # Korelasi dengan harga global (inverse — harga naik, volume sedikit turun)
                 price_effect = 1.0 - 0.05 * (global_coffee_price[i] - 1.5)
-                vol *= price_effect
+                vol_ton *= price_effect
                 
-                vol = max(vol, 0)
+                vol_ton = max(vol_ton, 0)
                 
                 # Harga per kg (bervariasi per tipe & tujuan)
                 if coffee_type == "Arabica":
@@ -193,17 +194,20 @@ def generate_dataset() -> pd.DataFrame:
                 price_per_kg = price_base * (1 + 0.02 * year_idx) + rng.normal(0, 0.1)
                 price_per_kg = max(price_per_kg, 1.0)
                 
-                value_usd = vol * price_per_kg
+                # Nilai FOB USD = volume (ton) * 1000 * harga/kg
+                value_usd = vol_ton * 1000.0 * price_per_kg
+                production = round(680_000 + 10_000 * year_idx + rng.normal(0, 15_000), 0)
                 
                 records.append({
                     "date": date,
                     "country": country,
                     "coffee_type": coffee_type,
-                    "volume_kg": round(vol, 2),
+                    "volume_ton": round(vol_ton, 2),
                     "value_usd": round(value_usd, 2),
                     "price_per_kg": round(price_per_kg, 4),
                     "global_coffee_price": global_coffee_price[i],
                     "usd_idr_rate": usd_idr_rate[i],
+                    "production": production,
                     "month": month,
                     "quarter": (month - 1) // 3 + 1,
                     "year": date.year,
@@ -234,10 +238,10 @@ if __name__ == "__main__":
     
     # Quick stats
     print("\n📊 Statistik Ringkas:")
-    print(f"   Volume total: {df['volume_kg'].sum():,.0f} kg")
+    print(f"   Volume total: {df['volume_ton'].sum():,.2f} ton")
     print(f"   Nilai total: ${df['value_usd'].sum():,.0f}")
     print(f"   Rata-rata harga/kg: ${df['price_per_kg'].mean():.2f}")
     print(f"\n   Top 5 negara (volume):")
-    top = df.groupby("country")["volume_kg"].sum().sort_values(ascending=False).head()
+    top = df.groupby("country")["volume_ton"].sum().sort_values(ascending=False).head()
     for country, vol in top.items():
-        print(f"   - {country}: {vol:,.0f} kg")
+        print(f"   - {country}: {vol:,.2f} ton")

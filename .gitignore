@@ -29,3 +29,6 @@ models/*.pt
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Dokumen laporan & jurnal (tidak ikut di-push ke GitHub)
+*.docx

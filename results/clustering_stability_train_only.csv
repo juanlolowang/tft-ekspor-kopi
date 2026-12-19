@@ -1,0 +1,2 @@
+full_period,train_only_period,n_countries,n_matching_countries,agreement_pct,adjusted_rand_index,train_cluster_1_n,train_cluster_2_n
+2014-01 to 2024-12,2014-01 to 2021-08,57,46,80.7,0.3526,44,13

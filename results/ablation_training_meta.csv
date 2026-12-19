@@ -1,0 +1,2 @@
+model,params,best_val_loss,best_epoch,stopped_epoch
+TFT w/o Cluster,123424,99885.7422,4,16
